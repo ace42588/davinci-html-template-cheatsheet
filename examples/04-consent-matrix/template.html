@@ -1,0 +1,16 @@
+{{#*inline "consents"}}
+{{#each types}}
+  <input type="checkbox" id="{{../provider}}.{{id}}"
+    {{#with (lookup ../existing ../provider)~}}{{#if (lookup . ../id)}}checked{{/if}}{{/with}}>
+  <label for="{{../provider}}.{{id}}">{{label}}</label>
+{{/each}}
+{{/inline}}
+
+<form id="consentForm">
+{{#each providers}}
+  <fieldset>
+    <legend>{{name}}</legend>
+    {{> consents provider=id types=../dataTypes existing=../existingConsents}}
+  </fieldset>
+{{/each}}
+</form>

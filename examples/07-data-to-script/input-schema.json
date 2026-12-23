@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "people": {
+      "type": "array",
+      "displayName": "People",
+      "propertyName": "people",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}

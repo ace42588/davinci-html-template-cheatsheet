@@ -1,0 +1,12 @@
+<p>First: {{licenses.[0].name}} ({{licenses.length}} total)</p>
+
+{{#each licenses as |license|}}
+  <h2>{{license.name}}</h2>
+  <ul>
+  {{#each license.attributes.[example.license.items]}}
+    <li>{{@index}}: {{id}} ({{license.name}})</li>
+  {{/each}}
+  </ul>
+{{/each}}
+
+<dl>{{#each licenses.[0].limits}}<dt>{{@key}}</dt><dd>{{this}}</dd>{{/each}}</dl>

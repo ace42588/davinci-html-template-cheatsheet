@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "id": "item-1",
+      "name": "Coffee",
+      "description": "Freshly brewed"
+    },
+    {
+      "id": "item-2",
+      "name": "Tea",
+      "description": "Loose leaf"
+    }
+  ]
+}

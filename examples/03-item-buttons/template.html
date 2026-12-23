@@ -1,0 +1,10 @@
+<h1>Menu</h1>
+{{#each items}}
+  <section>
+    <h2>{{name}}</h2>
+    <p>{{description}}</p>
+    [[[skcomponent "skbutton" id=id label="Add to order" value=id buttonType="next-event"]]]
+  </section>
+{{else}}
+  <p>Nothing available right now.</p>
+{{/each}}

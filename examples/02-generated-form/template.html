@@ -1,0 +1,15 @@
+<form id="generatedForm">
+{{#each formFieldsList}}{{#if displayName}}
+  {{#ifEquals preferredControlType "textField"}}
+    <label for="{{propertyName}}">{{displayName}}</label>
+    <input id="{{propertyName}}" type="{{#if hashedVisibility}}password{{else}}text{{/if}}">
+  {{/ifEquals}}
+  {{#ifEquals preferredControlType "toggleSwitch"}}
+    <label><input id="{{propertyName}}" type="checkbox"> {{displayName}}</label>
+  {{/ifEquals}}
+{{/if}}{{/each}}
+</form>
+
+<button id="btnSubmit" type="button" data-skcomponent="skbutton"
+        data-skbuttontype="form-submit" data-skform="generatedForm"
+        data-skbuttonvalue="SUBMIT">Continue</button>

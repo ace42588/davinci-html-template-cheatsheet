@@ -1,0 +1,27 @@
+{
+  "providers": [
+    {
+      "id": "provider-a",
+      "name": "Provider A"
+    },
+    {
+      "id": "provider-b",
+      "name": "Provider B"
+    }
+  ],
+  "dataTypes": [
+    {
+      "id": "contact",
+      "label": "Contact details"
+    },
+    {
+      "id": "history",
+      "label": "Order history"
+    }
+  ],
+  "existingConsents": {
+    "provider-b": {
+      "contact": true
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "licenses": {
+      "type": "array",
+      "displayName": "Licenses",
+      "propertyName": "licenses",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}

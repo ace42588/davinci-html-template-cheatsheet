@@ -1,0 +1,12 @@
+{
+  "people": [
+    {
+      "name": "Example O'User",
+      "note": "Has an apostrophe and \"quotes\""
+    },
+    {
+      "name": "Sample Person",
+      "note": "Has a \\ backslash and <b>markup</b>"
+    }
+  ]
+}

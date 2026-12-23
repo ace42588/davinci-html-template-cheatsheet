@@ -1,0 +1,4 @@
+{{#*inline "node"}}
+<li>{{name}}{{#if children}}<ul>{{#each children}}{{> node}}{{/each}}</ul>{{/if}}</li>
+{{/inline}}
+<ul>{{> node tree}}</ul>

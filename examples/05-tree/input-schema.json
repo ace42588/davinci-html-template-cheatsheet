@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "tree": {
+      "type": "object",
+      "displayName": "Tree",
+      "propertyName": "tree",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}

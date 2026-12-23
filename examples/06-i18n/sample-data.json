@@ -1,0 +1,28 @@
+{
+  "userLanguage": "en",
+  "title": "greeting",
+  "progress": {
+    "start": {
+      "current": true
+    },
+    "finish": {
+      "current": false
+    }
+  },
+  "availableLanguages": {
+    "en": {
+      "greeting": "Hello",
+      "progress": {
+        "start": "Start",
+        "finish": "Finish"
+      }
+    },
+    "fr": {
+      "greeting": "Bonjour",
+      "progress": {
+        "start": "Début",
+        "finish": "Fin"
+      }
+    }
+  }
+}

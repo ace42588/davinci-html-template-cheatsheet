@@ -1,0 +1,12 @@
+<label for="userLanguage">Language</label>
+<select id="userLanguage">
+  <option value="en">English</option>
+  <option value="fr">Français</option>
+</select>
+
+{{#with (lookup availableLanguages userLanguage) as |lang|}}
+  <h1>{{lookup lang ../title}}</h1>
+  <ol>{{#each ../progress}}<li>{{lookup lang/progress @key}}{{#if current}} ←{{/if}}</li>{{/each}}</ol>
+{{else}}
+  {{#with availableLanguages.en as |lang|}}<h1>{{lookup lang ../title}}</h1>{{/with}}
+{{/with}}

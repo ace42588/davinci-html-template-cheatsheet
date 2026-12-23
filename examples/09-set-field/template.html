@@ -1,0 +1,8 @@
+<form id="planForm">
+  <label for="plan">Plan</label>
+  <input id="plan">
+</form>
+<button type="button" class="pick" data-plan="basic">Basic</button>
+<button type="button" class="pick" data-plan="premium">Premium</button>
+
+{{#ifEquals plan "premium"}}<p>Includes priority support.</p>{{/ifEquals}}

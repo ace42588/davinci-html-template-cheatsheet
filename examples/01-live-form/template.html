@@ -1,0 +1,26 @@
+<form id="signup">
+  <div {{#ifEquals step "2"}}hidden{{/ifEquals}}>
+    <label for="email">Email</label>
+    <input id="email" type="email">
+
+    <label><input id="business" type="checkbox"> This is a business account</label>
+    {{#if business}}
+      <label for="company">Company name</label>
+      <input id="company">
+    {{/if}}
+  </div>
+
+  <div {{#ifEquals step "2"}}{{else}}hidden{{/ifEquals}}>
+    <p>Create an account for {{email}}?</p>
+  </div>
+</form>
+
+<label for="step">Step</label>
+<select id="step">
+  <option value="1">Your details</option>
+  <option value="2">Confirm</option>
+</select>
+
+<button id="btnSubmit" type="button" data-skcomponent="skbutton"
+        data-skbuttontype="form-submit" data-skform="signup"
+        data-skbuttonvalue="SUBMIT" data-skrequiredinputs="email">Create account</button>

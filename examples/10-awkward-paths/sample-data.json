@@ -1,0 +1,21 @@
+{
+  "licenses": [
+    {
+      "name": "Standard",
+      "limits": {
+        "seats": 5,
+        "projects": 10
+      },
+      "attributes": {
+        "example.license.items": [
+          {
+            "id": "editor"
+          },
+          {
+            "id": "viewer"
+          }
+        ]
+      }
+    }
+  ]
+}

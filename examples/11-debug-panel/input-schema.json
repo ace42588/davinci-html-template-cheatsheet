@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "debugData": {
+      "type": "object",
+      "displayName": "Debug data",
+      "propertyName": "debugData",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}

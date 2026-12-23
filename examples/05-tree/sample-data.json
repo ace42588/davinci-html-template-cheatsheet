@@ -1,0 +1,21 @@
+{
+  "tree": {
+    "name": "Company",
+    "children": [
+      {
+        "name": "Engineering",
+        "children": [
+          {
+            "name": "Platform"
+          },
+          {
+            "name": "Mobile"
+          }
+        ]
+      },
+      {
+        "name": "Support"
+      }
+    ]
+  }
+}

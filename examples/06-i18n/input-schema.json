@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "userLanguage": {
+      "type": "string",
+      "displayName": "User language",
+      "propertyName": "userLanguage",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    },
+    "title": {
+      "type": "string",
+      "displayName": "Title",
+      "propertyName": "title",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    },
+    "progress": {
+      "type": "object",
+      "displayName": "Progress",
+      "propertyName": "progress",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    },
+    "availableLanguages": {
+      "type": "object",
+      "displayName": "Available languages",
+      "propertyName": "availableLanguages",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}

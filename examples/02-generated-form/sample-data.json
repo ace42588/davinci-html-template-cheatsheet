@@ -1,0 +1,28 @@
+{
+  "formFieldsList": [
+    {
+      "propertyName": "buttonValue",
+      "preferredControlType": "textField",
+      "preferredDataType": "string"
+    },
+    {
+      "propertyName": "username",
+      "displayName": "Username",
+      "preferredControlType": "textField",
+      "preferredDataType": "string"
+    },
+    {
+      "propertyName": "password",
+      "displayName": "Password",
+      "preferredControlType": "textField",
+      "preferredDataType": "string",
+      "hashedVisibility": true
+    },
+    {
+      "propertyName": "remember",
+      "displayName": "Remember me",
+      "preferredControlType": "toggleSwitch",
+      "preferredDataType": "boolean"
+    }
+  ]
+}

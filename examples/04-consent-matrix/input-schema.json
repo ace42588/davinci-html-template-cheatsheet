@@ -1,0 +1,26 @@
+{
+  "type": "object",
+  "properties": {
+    "providers": {
+      "type": "array",
+      "displayName": "Providers",
+      "propertyName": "providers",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    },
+    "dataTypes": {
+      "type": "array",
+      "displayName": "Data types",
+      "propertyName": "dataTypes",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    },
+    "existingConsents": {
+      "type": "object",
+      "displayName": "Existing consents",
+      "propertyName": "existingConsents",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}
