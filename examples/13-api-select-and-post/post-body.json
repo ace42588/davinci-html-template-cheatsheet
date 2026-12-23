@@ -1,0 +1,28 @@
+{
+  "events": [
+    {
+      "id": "request-1:proj-10",
+      "type": "project.selected",
+      "occurredAt": "2025-01-01T12:00:00.000Z",
+      "subject": {
+        "id": "user-123"
+      },
+      "resource": {
+        "id": "proj-10",
+        "name": "Website refresh"
+      }
+    },
+    {
+      "id": "request-1:proj-20",
+      "type": "project.selected",
+      "occurredAt": "2025-01-01T12:00:00.000Z",
+      "subject": {
+        "id": "user-123"
+      },
+      "resource": {
+        "id": "proj-20",
+        "name": "Customer survey"
+      }
+    }
+  ]
+}

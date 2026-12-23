@@ -604,3 +604,4 @@ All ✅.
 | [`10-awkward-paths`](examples/10-awkward-paths/) | Dotted keys, array items, object loops |
 | [`11-debug-panel`](examples/11-debug-panel/) | Logging, pretty-printed JSON, log-level check |
 | [`12-auto-advance`](examples/12-auto-advance/) | Page that continues by itself |
+| [`13-api-select-and-post`](examples/13-api-select-and-post/) | Whole flow: call an API, show results as cards or a dropdown, POST the selection |

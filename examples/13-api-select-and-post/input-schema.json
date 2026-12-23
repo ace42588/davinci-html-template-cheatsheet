@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "items": {
+      "type": "array",
+      "displayName": "Items",
+      "propertyName": "items",
+      "preferredControlType": "textField",
+      "enableParameters": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<h1>Choose your projects</h1>
+
+{{#each items}}
+  <label class="card" for="choice_{{@index}}">
+    <input type="checkbox" class="choice" id="choice_{{@index}}" data-id="{{id}}">
+    <strong>{{name}}</strong>
+    <small>{{group}}</small>
+    {{#if description}}<p>{{description}}</p>{{/if}}
+  </label>
+{{else}}
+  <p>There is nothing to choose from.</p>
+{{/each}}
+
+{{#if items.length}}
+  <p id="noneSelected" role="alert" hidden>Choose at least one.</p>
+  <button type="button" id="confirm">Continue</button>
+{{/if}}
+
+<!-- The script fills this in and submits it. -->
+<form id="selectionForm" style="display:none">
+  <input type="hidden" id="selection">
+</form>
+<button id="dvSubmit" type="button" style="display:none" data-skcomponent="skbutton"
+        data-skbuttontype="form-submit" data-skform="selectionForm"
+        data-skbuttonvalue="SUBMIT"></button>

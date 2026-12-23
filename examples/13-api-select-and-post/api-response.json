@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "id": "user-123",
+      "displayName": "Sample Person",
+      "teams": [
+        {
+          "teamId": "team-1",
+          "name": "Design",
+          "projects": [
+            { "projectId": "proj-10", "name": "Website refresh", "status": "active", "description": "New look for the public site" },
+            { "projectId": "proj-11", "name": "Old brochure", "status": "archived", "description": "No longer in use" }
+          ]
+        },
+        {
+          "teamId": "team-2",
+          "name": "Research",
+          "projects": [
+            { "projectId": "proj-20", "name": "Customer survey", "status": "active", "description": "Quarterly \"voice of the customer\" survey" },
+            { "projectId": "proj-10", "name": "Website refresh", "status": "active", "description": "New look for the public site" }
+          ]
+        }
+      ]
+    }
+  ]
+}

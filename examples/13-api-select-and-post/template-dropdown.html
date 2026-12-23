@@ -1,0 +1,18 @@
+<h1>Choose a project</h1>
+
+{{#if items.length}}
+<form id="selectionForm">
+  <label for="selection">Project</label>
+  <select id="selection">
+    <option value="">Choose…</option>
+    {{#each items}}
+    <option value="{{id}}">{{name}} ({{group}})</option>
+    {{/each}}
+  </select>
+</form>
+<button id="btnSubmit" type="button" data-skcomponent="skbutton"
+        data-skbuttontype="form-submit" data-skform="selectionForm"
+        data-skbuttonvalue="SUBMIT" data-skrequiredinputs="selection">Continue</button>
+{{else}}
+<p>There is nothing to choose from.</p>
+{{/if}}

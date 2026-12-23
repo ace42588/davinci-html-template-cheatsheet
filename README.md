@@ -10,7 +10,7 @@ The short version: the HTML field is a [Handlebars](https://handlebarsjs.com/gui
 ```
 
 - **[CHEATSHEET.md](CHEATSHEET.md)**: how rendering works, Handlebars reference, recipes, gotchas, debugging and security
-- **[examples/](examples/)**: twelve small templates to paste into a node
+- **[examples/](examples/)**: twelve small templates to paste into a node, plus one end-to-end flow recipe
 
 Most client-side behaviour was tested with the June 2022 version of the standard flow player. The cheatsheet marks what was tested, what was seen in working flows and what is unconfirmed. Check anything important in your own environment.
 

@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "proj-10",
+      "name": "Website refresh",
+      "description": "New look for the public site",
+      "group": "Design"
+    },
+    {
+      "id": "proj-20",
+      "name": "Customer survey",
+      "description": "Quarterly \"voice of the customer\" survey",
+      "group": "Research"
+    }
+  ]
+}

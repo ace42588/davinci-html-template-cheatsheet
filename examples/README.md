@@ -1,6 +1,6 @@
 # Examples
 
-Each folder holds the pieces of one **Custom HTML Template** node. All data is invented.
+Each folder holds the pieces of one **Custom HTML Template** node. The exception is [`13-api-select-and-post`](13-api-select-and-post/), which covers a whole flow and has its own README. All data is invented.
 
 | File | Paste into |
 |---|---|
